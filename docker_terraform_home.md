@@ -7,3 +7,10 @@
   docker run --rm --entrypoint bash -it python:3.13.11-slim python 
   #entrypoint bash helps us to start container and run things via bash
     
+2)
+- db is the Docker Compose service name, used for communication between containers.
+- 5432 is PostgreSQL's internal container port.
+- 5433 is the port exposed on your host machine (localhost).
+So:
+- From another Docker container: db:5432
+- From your host machine: localhost:5433
