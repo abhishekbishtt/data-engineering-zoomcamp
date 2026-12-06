@@ -8,7 +8,7 @@
   #entrypoint bash helps us to start container and run things via bash
     
 2)
-- db is the Docker Compose service name, used for communication between containers.
+- db is the Docker Compose service name, used for communication between containers in the given code 
 - 5432 is PostgreSQL's internal container port.
 - 5433 is the port exposed on your host machine (localhost).
 So:
