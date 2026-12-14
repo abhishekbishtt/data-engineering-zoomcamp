@@ -18,3 +18,6 @@ system_design_h2
 Groups frequently accessed columns together.
 Can reduce unnecessary data reads and disk I/O.
 May introduce additional join overhead when retrieving complete records.
+
+
+indepth link https://www.geeksforgeeks.org/system-design/data-partitioning-techniques/
