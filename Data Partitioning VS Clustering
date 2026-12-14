@@ -1,1 +1,20 @@
+Data partitioning is broadly classified into two types based on how the dataset is divided.
 
+1. Horizontal Partitioning
+
+Horizontal partitioning divides a table into smaller partitions based on rows. Each partition maintains the same table structure but contains a different subset of records.
+
+
+Each partition contains the same set of columns.
+Partitions can reside on the same server or across multiple servers.
+When horizontal partitions are distributed across multiple machines, it is commonly known as sharding.
+
+
+2)Vertical Partitioning
+
+Vertical partitioning divides a table based on columns and their access patterns. Each partition contains a subset of columns, typically with a common identifier to reconstruct the original records.
+
+system_design_h2
+Groups frequently accessed columns together.
+Can reduce unnecessary data reads and disk I/O.
+May introduce additional join overhead when retrieving complete records.
